@@ -3,7 +3,7 @@
 
 - Giao diện cửa sổ JavaFX.
 - Có chức năng quản lý sinh viên.
-  + Thêm, sửa, xóa sinh viên.
+  + Thêm, sửa, xóa sinh viên, tìm kiếm sinh viên.
   + Liệt kê thông tin về sinh viên, có thể lọc ra các sinh viên có điểm trung bình > n (n tùy chọn).
 - Có chức năng quản lý môn học.
   + Thêm, sửa, xóa môn học.
