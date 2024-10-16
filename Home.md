@@ -1,20 +1,26 @@
 # Project : Student Management
 # Requirements
 
-- Giao diện cửa sổ JavaFX.
+- Giao diện cửa sổ Java-Swing.
 - Có chức năng quản lý sinh viên.
-  + Thêm, sửa, xóa sinh viên, tìm kiếm sinh viên.
-  + Liệt kê thông tin về sinh viên, có thể lọc ra các sinh viên có điểm trung bình > n (n tùy chọn).
-- Có chức năng quản lý môn học.
-  + Thêm, sửa, xóa môn học.
-- Có chức năng đăng ký học cho sinh viên
-  + Sinh viên có thể đăng ký môn học mà mình muốn.
-- Có chức năng nhập điểm cho sinh viên
-  + Nhập điểm môn học mà sinh viên đã học bằng cách sử dụng chức năng này.
-- Dữ liệu được lưu trữ xuống file nhị phân
-  + Cần tạo các lớp liên quan đến “sinh viên”, “môn học” để đọc, ghi xuống 1 hay nhiều file.
-- Khi làm việc với dữ liệu trong bộ nhớ, dữ liệu cần được lưu trữ dưới dạng các Collection tùy chọn
-như ArrayList, LinkedList, Map, ....
+  -Hệ thống “Quản lý đăng ký môn học của sinh viên” được phân rã như sau:
++Quản lý sinh viên
+Lưu môn học đã đăng ký: Sau khi hệ thống kiểm tra các điều kiện thỏa mãn sẽ đăng ký thành công và lưu lại môn học đã đăng ký của sinh viên.
+Danh sách sinh viên đã đăng ký: Thống kê ra thành list danh sách sinh viên đã đăng ký của từng lớp học.
++Quản lý khóa học
+Danh sách khóa học: Thống kê ra thành list danh sách khóa học có trong hệ thống
+Tạo khóa học: Dựa vào thông tin liên quan đến khóa học, tạo loại khóa học cụ thể.
+Cập nhật khóa học: Khi có sự thay đổi cần chỉnh sửa liên quan đến các thuộc tính trong khóa học.
+
+
++Quản lý lớp học
+Danh sách lớp học: Thống kê ra thành list danh sách lớp học có trong hệ thống
+Tạo lịch học: Dựa vào thông tin khóa học, tạo lịch học cụ thể để sinh viên có thể sắp xếp thời khóa biểu.
+Cập nhật lớp học: Khi có sự thay đổi cần chỉnh sửa liên quan đến các thuộc tính trong lớp học.
++Xử lý đăng ký 
+Kiểm tra: khi sinh viên đăng ký lớp học, hệ thống sẽ kiểm tra các điều kiện đăng ký (số lượng, lịch học)
+Tạo thông báo thất bại/thành công: nếu sinh viên không đủ điều kiện hoặc môn học/lớp học đã hết chỗ thì sinh viên không thể đăng ký học phần.
+Lập phiếu đăng ký: sau khi sinh viên lưu danh sách môn học đã đăng ký, hệ thống sẽ lập phiếu thông tin.
 
 # UML Diagram
 
